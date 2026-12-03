@@ -25,12 +25,12 @@ public class DigitSum {
             n*=-1;
         }
 
-        int sum_so_far = 0;
+        int sumSoFar = 0;
         while (n > 0) {
-            sum_so_far += n % 10;
+            sumSoFar += n % 10;
             n = n/10;
         }
 
-        return sum_so_far;
+        return sumSoFar;
     }
 }
